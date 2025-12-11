@@ -22,6 +22,7 @@ import konstruct from '../Images/PortFolio/konstruct.png'
 import ujjo from '../Images/PortFolio/ujjo.png'
 import todo from '../Images/PortFolio/todo.png'
 import Investolazlo from '../Images/PortFolio/Investolazlo.png'
+import forecastImg from '../Images/PortFolio/forecastimg.jpg'
 const initialState = {
     contactsLink: [
         { name: "telegram", link: "https://t.me/mylitlezummer", icon: telegram },
@@ -157,6 +158,12 @@ const initialState = {
             link: 'https://vlad-islav8.github.io/Investolazlo/', 
             prev: Investolazlo, 
             title: 'Лендинг для бизнесса. Струкртура и дизайн сайта отлично показывают мои навыки в работе с grid / flex'
+        },
+        {
+            name: 'forecastFree', 
+            link: 'https://vlad-islav8.github.io/forecastFree/', 
+            prev: forecastImg, 
+            title: 'Сервис по просмотру погоды в реальном времени, Поддерживает все города мира.'
         },
     ]
 }
