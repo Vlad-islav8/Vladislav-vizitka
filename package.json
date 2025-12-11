@@ -1,6 +1,6 @@
 {
-  "homepage": "https://Vlad-islav8.github.io/vizitka",
-  "name": "vizitka",
+  "homepage": "https://Vlad-islav8.github.io/MyVisitka",
+  "name": "MyVisitka",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -9,9 +9,9 @@
     "lint": "eslint .",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+    "deploy": "gh-pages -d dist",
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "vite build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
