@@ -24,6 +24,8 @@ import todo from '../Images/PortFolio/todo.png'
 import Investolazlo from '../Images/PortFolio/Investolazlo.png'
 import forecastImg from '../Images/PortFolio/forecastimg.jpg'
 import JikanAPI from '../Images/PortFolio/JikanAPI.jpg'
+
+
 const initialState = {
     contactsLink: [
         { name: "telegram", link: "https://t.me/mylitlezummer", icon: telegram },
