@@ -23,6 +23,7 @@ import ujjo from '../Images/PortFolio/ujjo.png'
 import todo from '../Images/PortFolio/todo.png'
 import Investolazlo from '../Images/PortFolio/Investolazlo.png'
 import forecastImg from '../Images/PortFolio/forecastimg.jpg'
+import JikanAPI from '../Images/PortFolio/JikanAPI.jpg'
 const initialState = {
     contactsLink: [
         { name: "telegram", link: "https://t.me/mylitlezummer", icon: telegram },
@@ -55,114 +56,120 @@ const initialState = {
     contactsModal: false,
     technologies: [
         {
-            name: "html", 
-            title: "Язык гипертекстовой разметки", 
-            icon: html, 
+            name: "html",
+            title: "Язык гипертекстовой разметки",
+            icon: html,
             info: "HTML это язык разметки для создания веб страниц. Он определяет структуру и содержание сайта, например текст, ссылки, изображения. Без HTML браузеры не смогут правильно отображать информацию. Основа веб разработки."
         },
         {
-            name: "css", 
-            title: "Стилизация приложения", 
-            icon: css, 
+            name: "css",
+            title: "Стилизация приложения",
+            icon: css,
             info: "CSS — язык стилей для оформления веб-страниц. Задает внешний вид HTML-элементов: шрифты, цвета, расположение. Отделяет дизайн от структуры. Зачем: Без CSS сайты выглядят как простой текст. Позволяет адаптировать дизайн под разные устройства."
         },
         {
-            name: "sass", 
-            title: "Препроцессор для удобсвта использолвания Css", 
-            icon: sass, 
+            name: "sass",
+            title: "Препроцессор для удобсвта использолвания Css",
+            icon: sass,
             info: "Sass это препроцессор CSS. Добавляет функции вроде переменных, вложенных правил и миксинов. Компилируется в обычный CSS. Облегчает написание стилей, делает код чище и удобнее для больших проектов. Позволяет повторно использовать код и упрощает поддержку."
         },
         {
-            name: "js", 
-            title: "Мой основной язык програмирования", 
+            name: "js",
+            title: "Мой основной язык програмирования",
             icon: js,
             info: "JavaScript — язык программирования для веб-разработки. Позволяет создавать интерактивные элементы на странице, обрабатывать действия пользователя и динамически изменять контент без перезагрузки страницы. Работает в браузере и на сервере, поддерживает асинхронные операции и взаимодействие с API. Основа современной фронтенд-разработки."
         },
         {
-            name: "React", 
-            title: "Основная библиотека для разработки интерфейсов", 
-            icon: react, 
+            name: "React",
+            title: "Основная библиотека для разработки интерфейсов",
+            icon: react,
             info: "React — JavaScript-библиотека для создания пользовательских интерфейсов. Использует компонентный подход и виртуальный DOM для эффективного обновления отображения. Позволяет разрабатывать сложные SPA с высокой производительностью и переиспользуемыми компонентами. Широко применяется в современной фронтенд-разработке."
         },
         {
-            name: "Redux", 
-            title: "Стейт менеджмент", 
-            icon: redux, 
+            name: "Redux",
+            title: "Стейт менеджмент",
+            icon: redux,
             info: "Redux — библиотека для управления состоянием JavaScript-приложений. Основан на принципах единого источника истины и неизменяемости состояния. Используется для централизованного хранения и предсказуемого обновления данных, особенно в больших приложениях. Часто применяется с React."
         },
         {
-            name: "API / REST API", 
-            title: "Взаимодействие клиента с сервером", 
-            icon: api, 
+            name: "API / REST API",
+            title: "Взаимодействие клиента с сервером",
+            icon: api,
             info: "API — интерфейс для взаимодействия между программами. Определяет запросы и ответы для обмена данными. REST API — архитектурный стиль API, использующий HTTP-методы. Работает с ресурсами через URL, возвращает данные в JSON/XML. Используется для связи фронтенда с бэкендом, интеграции сервисов и доступа к данным."
         },
         {
-            name: "TypeScript", 
-            title: "Типизированный Js для крупных проектов", 
-            icon: typescript, 
+            name: "TypeScript",
+            title: "Типизированный Js для крупных проектов",
+            icon: typescript,
             info: "TypeScript — строго типизированный язык программирования, расширяющий JavaScript. Добавляет статическую проверку типов, интерфейсы и другие возможности. Компилируется в обычный JavaScript. Улучшает поддержку кода, помогает избегать ошибок на этапе разработки. Популярен в крупных проектах."
         },
 
     ],
     portfolio: [
         {
-            name: 'avtoMob', 
-            link: 'https://vlad-islav8.github.io/avtoMob/', 
-            prev: avtoMob, 
+            name: 'JikanAPI exploler',
+            link: 'https://vlad-islav8.github.io/JikanAPI_Exploller/',
+            prev: JikanAPI,
+            title: 'Интерактивный сайт по просмотру информации о тайтлах(аниме, манга, персонажи)'
+        },
+        {
+            name: 'avtoMob',
+            link: 'https://vlad-islav8.github.io/avtoMob/',
+            prev: avtoMob,
             title: 'Сайт по подбору авто. Выполнен на React + Redux toolkit. Сайт имеет функционал поиска, фильтрации, сортировки авто. Он отлично показывает мои способности работы с Redux'
         },
         {
-            name: 'stroika', 
-            link: 'https://vlad-islav8.github.io/StroikaMirSite-Myltipage-/', 
-            prev: stroika, 
+            name: 'stroika',
+            link: 'https://vlad-islav8.github.io/StroikaMirSite-Myltipage-/',
+            prev: stroika,
             title: 'Трех страничный лендинг сайта строительных интсрументов, выполнен на чистом React'
         },
         {
-            name: 'furniture', 
-            link: 'https://vlad-islav8.github.io/furnitureSite-Myltipage-/', 
-            prev: furniture, 
+            name: 'furniture',
+            link: 'https://vlad-islav8.github.io/furnitureSite-Myltipage-/',
+            prev: furniture,
             title: 'Трех страничный лендинг сайта мебельной фурнитуры, выполнен на чистом React'
         },
         {
-            name: 'neon', 
-            link: 'https://vlad-islav8.github.io/Neon-bricks/', 
-            prev: neon, 
+            name: 'neon',
+            link: 'https://vlad-islav8.github.io/Neon-bricks/',
+            prev: neon,
             title: 'Личный сайт браузерной игры. Разработан в стилистике самой игры. Сайт показыват мои навыки работы с Cookies'
         },
         {
-            name: 'calculator', 
-            link: 'https://vlad-islav8.github.io/Xiaomi-calculator-app/', 
-            prev: calculator, 
+            name: 'calculator',
+            link: 'https://vlad-islav8.github.io/Xiaomi-calculator-app/',
+            prev: calculator,
             title: 'Точная копия калькулятора с телефонов xiaomi выполнен в 1 файле. Логика написанна на чистом js'
         },
         {
-            name: 'konstruct', 
-            link: 'https://vlad-islav8.github.io/-Konstruck/#', 
-            prev: konstruct, 
+            name: 'konstruct',
+            link: 'https://vlad-islav8.github.io/-Konstruck/#',
+            prev: konstruct,
             title: 'Одна из первых моих успешных работ. Лендинг выполнен на html, css'
         },
         {
-            name: 'ujjo', 
-            link: 'https://vlad-islav8.github.io/-ujjo/#', 
-            prev: ujjo, 
+            name: 'ujjo',
+            link: 'https://vlad-islav8.github.io/-ujjo/#',
+            prev: ujjo,
             title: 'Красивый лендинг ресторана'
         },
         {
-            name: 'todo', 
-            link: 'https://vlad-islav8.github.io/TODO-LIST/', 
-            prev: todo, 
+            name: 'todo',
+            link: 'https://vlad-islav8.github.io/TODO-LIST/',
+            prev: todo,
             title: 'TODO Трекер задач. Написан на чистом React. Сохраняет задачи в локальное хранилище брузера. Имеет функционал добавления, удаления, сортировки задач. Готовую можно отметить как выполненную. Так же задачи можно редактировать '
         },
         {
-            name: 'Investolazlo', 
-            link: 'https://vlad-islav8.github.io/Investolazlo/', 
-            prev: Investolazlo, 
+            name: 'Investolazlo',
+            link: 'https://vlad-islav8.github.io/Investolazlo/',
+            prev: Investolazlo,
             title: 'Лендинг для бизнесса. Струкртура и дизайн сайта отлично показывают мои навыки в работе с grid / flex'
         },
         {
-            name: 'forecastFree', 
-            link: 'https://vlad-islav8.github.io/forecastFree/', 
-            prev: forecastImg, 
+            name: 'forecastFree',
+            link: 'https://vlad-islav8.github.io/forecastFree/',
+            prev: forecastImg,
             title: 'Сервис по просмотру погоды в реальном времени, Поддерживает все города мира.'
         },
     ]
@@ -196,7 +203,7 @@ const AdminReducer = createSlice({
         setDisplayCurrent(state, action) {
             state.displayCurrent = action.payload
         },
-        setContactsModal(state,action) {
+        setContactsModal(state, action) {
             state.contactsModal = action.payload
         }
     }
